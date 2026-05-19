@@ -16,9 +16,9 @@ void min(int arr[],int n){
     printf("The minimum value of the array is: %d\n", min);
 }
 
-void prime(n){
+void prime(int n){
     int flag=1;
-    for(int i=2;i<sqrt(n);i++){
+    for(int i=2;i<=sqrt(n);i++){
         if(n%i==0){
             flag=0;
             break;
@@ -28,12 +28,12 @@ void prime(n){
     else printf("NO, the number is not a prime number\n");
 }
 
-void odd(n){
+void odd(int n){
     if(n%2==0) printf("The number is NOT ODD\n");
     else printf("The number is ODD\n");
 }
 
-void even(n){
+void even(int n){
     if(n%2==0) printf("The number is EVEN\n");
     else printf("The number is NOT EVEN\n");
 }
@@ -55,7 +55,7 @@ int digitsum(int n){
     return sum;
 }
 
-int reverse(n){
+int reverse(int n){
     int rev=0;
     while(n!=0){
         rev*=10;
@@ -65,7 +65,7 @@ int reverse(n){
     return rev;
 }
 
-void palindrome(n){
+void palindrome(int n){
     int nonrev=n;
     int rev=0;
     while(n!=0){
